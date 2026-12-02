@@ -22,7 +22,7 @@ Run `python build.py`, then `python -m http.server 8765 --bind 127.0.0.1 --direc
 
 ## Search discovery
 
-The build produces `robots.txt` and `sitemap.xml` with the GitHub Pages URLs. The GitHub address is a separate Google Search Console property from the former websites. To verify it, add its URL-prefix property in Search Console, then supply that property's HTML verification value as `google_site_verification` in `site-data.json`. Rebuild and publish, verify ownership in Google, and submit `sitemap.xml`. The field is empty until a matching verification value is supplied.
+The build produces `robots.txt` and `sitemap.xml` with the GitHub Pages URLs. The GitHub address is a separate Google Search Console property from the former websites. The owner's supplied HTML verification value is configured as `google_site_verification` in `site-data.json` and rendered into every page's head. Keep this value on subsequent updates. Once it is published, the owner must complete verification in Google Search Console, submit `sitemap.xml`, and request indexing. Installing the tag does not itself confirm verification or indexing.
 
 ## Attribution
 
