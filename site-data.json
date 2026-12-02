@@ -1,0 +1,313 @@
+{
+  "name": "Israel García Domínguez",
+  "title": "Economist · Postdoctoral researcher",
+  "affiliation": "Thünen Institute",
+  "location": "Braunschweig, Germany",
+  "email": "israelgarcia_dominguez@hotmail.com",
+  "google_site_verification": "",
+  "intro": "I study how public policy shapes decisions, from local government budgets to firms and rural economies.",
+  "bio": "I am an economist and research fellow at the Thünen Institute in Braunschweig. I received my PhD in Economics from the University of Marburg in 2024. My research connects political economy, public economics, gender economics, and environmental economics.",
+  "methods": "I use quasi-experimental methods and survey data to understand how people, firms, and governments respond to changes in policy.",
+  "cv": "assets/Israel-Garcia-Dominguez-CV.pdf",
+  "cv_updated": "October 2026",
+  "research_interests": [
+    "Political economy",
+    "Public economics",
+    "Gender economics",
+    "Environmental economics"
+  ],
+  "education": [
+    {
+      "institution": "University of Marburg",
+      "qualification": "PhD in Economics",
+      "dates": "2017–2024",
+      "detail": "Adviser: Bernd Hayo"
+    },
+    {
+      "institution": "Goethe University Frankfurt",
+      "qualification": "PhD courses in Economics",
+      "dates": "2014–2016",
+      "detail": "GSEFM programme"
+    },
+    {
+      "institution": "University of Marburg",
+      "qualification": "M.S. in Economics and Institutions",
+      "dates": "2011–2013",
+      "detail": "GPA: 12.4/15"
+    },
+    {
+      "institution": "University Carlos III Madrid",
+      "qualification": "B.S. in Business Administration & Management",
+      "dates": "2002–2006",
+      "detail": "GPA: 7.7/10"
+    }
+  ],
+  "experience": [
+    {
+      "institution": "Universitat de Valencia",
+      "role": "Visiting Researcher",
+      "dates": "October 2026"
+    },
+    {
+      "institution": "Thünen Institute",
+      "role": "Research Fellow",
+      "dates": "2024–2026"
+    },
+    {
+      "institution": "University of Marburg",
+      "role": "Research and Teaching Assistant · Macroeconomics",
+      "dates": "2016–2023"
+    },
+    {
+      "institution": "University of Marburg",
+      "role": "Research Assistant · Microeconomics",
+      "dates": "Summer 2012"
+    },
+    {
+      "institution": "University of Marburg",
+      "role": "Research Assistant · Macroeconomics",
+      "dates": "Winter 2012"
+    },
+    {
+      "institution": "BBVA",
+      "role": "Financial Adviser",
+      "dates": "2006–2010"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Stata",
+      "detail": "Strong programming and analysis skills"
+    },
+    {
+      "name": "R",
+      "detail": "Intermediate programming and data analysis"
+    },
+    {
+      "name": "MS Office",
+      "detail": "Advanced"
+    },
+    {
+      "name": "Agentic coding",
+      "detail": "Strong skills"
+    }
+  ],
+  "languages": [
+    {
+      "name": "Spanish",
+      "detail": "Native"
+    },
+    {
+      "name": "English",
+      "detail": "Fluent"
+    },
+    {
+      "name": "German",
+      "detail": "Intermediate"
+    }
+  ],
+  "refereeing": [
+    "European Journal of Political Economy",
+    "Applied Economics",
+    "Hacienda Pública Española / Review of Public Economics"
+  ],
+  "training": {
+    "title": "Designing and Managing Research Projects",
+    "programme": "EMF",
+    "dates": "2023–2025"
+  },
+  "conferences": [
+    {
+      "event": "RessortForschtKlima",
+      "place": "Berlin, Germany",
+      "date": "June 2025"
+    },
+    {
+      "event": "The Political Economy of Democracy and Dictatorship",
+      "place": "Münster, Germany",
+      "date": "February 2025"
+    },
+    {
+      "event": "ZEW Public Finance Conference",
+      "place": "Mannheim, Germany",
+      "date": "May 2024"
+    },
+    {
+      "event": "European Public Choice Society",
+      "place": "Vienna, Austria",
+      "date": "April 2024"
+    },
+    {
+      "event": "ZEW Public Finance Conference",
+      "place": "Mannheim, Germany",
+      "date": "May 2023"
+    },
+    {
+      "event": "European Public Choice Society",
+      "place": "Hannover, Germany",
+      "date": "March 2023"
+    },
+    {
+      "event": "16th Workshop on Political Economy",
+      "place": "Dresden, Germany",
+      "date": "November 2022"
+    },
+    {
+      "event": "Lisbon Meeting on Economics and Political Science",
+      "place": "Lisbon, Portugal",
+      "date": "September 2022"
+    },
+    {
+      "event": "European Public Choice Society",
+      "place": "Lucerne, Switzerland",
+      "date": "April 2020"
+    },
+    {
+      "event": "Workshop EP@B ‘Economics and politics’",
+      "place": "Brussels, Belgium",
+      "date": "December 2019"
+    }
+  ],
+  "profiles": [
+    {
+      "label": "Thünen profile",
+      "url": "https://www.thuenen.de/en/institutes/rural-areas/institute-of-rural-economics/staff/scientific-staff/garcia-dominguez-israel-m-sc"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/israel-garc%C3%ADa-dom%C3%ADnguez-22aa5247/"
+    },
+    {
+      "label": "X",
+      "url": "https://x.com/Israel_garciad"
+    }
+  ],
+  "papers": [
+    {
+      "id": "politicians-sex",
+      "type": "publication",
+      "year": "2025",
+      "title": "The influence of politicians’ sex on political budget cycles: An empirical analysis of Spanish municipalities",
+      "coauthors": "With Bernd Hayo",
+      "venue": "Economics & Politics · 37, 243–270",
+      "url": "https://doi.org/10.1111/ecpo.12318",
+      "linkLabel": "Journal article",
+      "abstract": "Does a politician's sex influence political budget cycles (PBCs)? We answer this question using a sample of Spanish municipalities from the Madrid region for the period 2010–2019. The Madrid region has a homogenous set of budget rules that allow consistent categorization of budget expenditure items as either “mandatory” or “non‐mandatory” public services. After differentiating between smaller and larger municipalities, gender influence is studied along two dimensions: the mayor's sex and the share of women in government. Our findings include, in regard to mandatory spending in smaller municipalities, that gender-balanced governments induce PBCs. In larger municipalities, when the share of women in government is above 60%, electoral spending is increased by up to 10% of an average municipal budget for mandatory spending, and up to 2.2% for non‐mandatory. These findings are generally supported in a mixed‐gender close election analysis."
+    },
+    {
+      "id": "fiskalregeln",
+      "type": "publication",
+      "year": "2025",
+      "title": "Wirken Fiskalregeln kontextspezifisch? Evidenz für Gemeinden in Spanien",
+      "coauthors": "With Bernd Hayo",
+      "venue": "Perspektiven der Wirtschaftspolitik · 26(2), 164–173",
+      "language": "de",
+      "url": "https://doi.org/10.1515/pwp-2025-0009",
+      "linkLabel": "Journal article",
+      "abstract": "In diesem Aufsatz untersuchen Israel García und Bernd Hayo die Interaktion zwischen Fiskalregeln und geschlechterspezifischen Wahlrechtsregeln am Beispiel der Gemeinden in der spanischen Region Madrid. Dabei konzentrieren sie sich auf zwei Typen von Fiskalregeln: Regeln zur föderalen Aufgabenverteilung und Regeln zur Förderung der Budgettransparenz. Im Hinblick auf Regeln zur föderalen Aufgabenverteilung zeigt ihre Analyse, dass eine gesetzlich vorgeschriebene Verlagerung von Sozialausgaben von der kommunalen auf die regionale Ebene wie erwünscht zu einer Ausgabenreduktion in den Gemeinden führt. Dieser Effekt ist jedoch nur halb so stark ausgeprägt, wenn in den Wahlen zum Gemeinderat Geschlechterquoten Anwendung finden, was mit einem größeren Anteil weiblicher Ratsmitglieder einhergeht. Im Hinblick auf Regeln zur Förderung der Budgettransparenz stellt sich heraus, dass in diesen Gemeinden die Budgetpläne unverzerrte Indikatoren der endgültigen Budgets sind und dass die Volatilität der Fehler in den Budgetprognosen geringer ausfällt. Dies lässt sich als Hinweis darauf interpretieren, dass ein größerer Frauenanteil im Gemeinderat zu mehr Budgettransparenz führt. Insgesamt deutet die Analyse darauf hin, dass die Wirkung von Fiskalregeln kontextspezifisch sein kann."
+    },
+    {
+      "id": "signalling",
+      "type": "publication",
+      "year": "2021",
+      "title": "Political budget cycles revisited: Testing the signalling process",
+      "coauthors": "With Bernd Hayo",
+      "venue": "European Journal of Political Economy · 69, Article 102030",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0176268021000318",
+      "linkLabel": "Journal article",
+      "abstract": "A widespread view in the ‘political budget cycles’ literature is that incumbent politicians seek to influence voters’ perceptions of their competence and/or preferences by using the composition of the fiscal budget as a signalling tool. However, little is known about whether voters actually receive and perceive the signal in that way. To empirically assess the relevance of the signalling channel at the municipal level, we conducted a survey among 2000 representative German citizens in 2018. Only a small fraction of voters feel well-informed about the fiscal budget signal and use the information it contains to decide whether to vote for the incumbent politician. Persons paying more attention to the signal sent by local politicians live in smaller municipalities, are more satisfied with their economic situation, are more educated, and do not feel that they are being electorally manipulated. Our analysis raises doubt about the relevance of budget composition as a signalling mechanism for voters at the local level ."
+    },
+    {
+      "id": "forecast-errors",
+      "type": "working",
+      "year": "2023",
+      "title": "Budget Forecast Errors in Spanish Municipalities: The Role of Transparency",
+      "coauthors": "Israel García Domínguez",
+      "venue": "MAGKS Discussion Paper Series · 27–2023",
+      "url": "https://archiv.ub.uni-marburg.de/es/2023/0187/pdf/27-2023_garcia.pdf",
+      "linkLabel": "Paper (PDF)",
+      "abstract": "Does budget transparency effectively limit the use of creative accounting to circumvent fiscal rules? Through examining a Spanish reform that limited the obligation to provide regular budget information, I study the effect of relaxing transparency rules on budget forecast errors. After the reform, municipalities with less than 5,000 inhabitants were not obligated to provide quarterly information on cumulative budget execution and forecast deviations. Using a difference-in-differences estimator in a sample of municipalities from this Madrid region between 2010−2019, I compare expenditure and revenue forecast errors between municipalities below 5,000 inhabitants (treatment group) and above 5,000 inhabitants (control group). I observe that reducing the frequency of budget reporting leads to a systematic underestimation of planned expenditures and revenues. Furthermore, most differences are found in pre- and electoral periods, indicating a political forecast cycle. I then combine the introduction of a gender quota with the transparency reform to study gender differences in budget forecast errors, finding that female politicians systematically deviate from initial expenditure projections for electoral purposes."
+    },
+    {
+      "id": "fiscal-reform",
+      "type": "publication",
+      "year": "2026",
+      "title": "Fiscal Reform in Spanish Municipalities: Gender Differences in Budgetary Adjustment",
+      "coauthors": "With Bernd Hayo",
+      "venue": "Journal of Economic Behavior & Organization · 249, Article 107720",
+      "url": "https://doi.org/10.1016/j.jebo.2026.107720",
+      "linkLabel": "Journal article",
+      "abstract": "Do gender differences matter for politicians' budgetary behaviour when confronted with institutional change? Following Spain's 2013 municipal reform, municipalities with more than 20,000 inhabitants lost responsibility for social services provision. Using a difference-in-differences design on municipalities in the Madrid region from 2010 to 2019, we find no effect of female representation on social services spending in the absence of the reform. Once the reform is taken into account, however, social services spending falls significantly in treated municipalities, and the decline is smaller where the share of female politicians is higher: governments with a female share of about 30% cut spending by an amount equivalent to more than 50% of average social services spending, whereas those with a 45% female share reduce spending by less than 20%. These findings suggest that female politicians are more likely to protect social services spending at the municipal level as responsibilities shift to the regional level."
+    },
+    {
+      "id": "public-attitudes",
+      "type": "working",
+      "year": "2018",
+      "title": "Public Attitudes Towards Asylum Seekers, Immigrants in the Workplace, Inflation, and Local Budgets: Evidence from a Representative Survey of the German Population",
+      "coauthors": "With Bernd Hayo, Pierre-Guillaume Méon, Florian Neumeier, and Duncan Roth",
+      "venue": "MAGKS Discussion Paper Series · 19–2018",
+      "url": "https://archiv.ub.uni-marburg.de/es/2024/0573/pdf/19-2018_hayo.pdf",
+      "linkLabel": "Paper (PDF)",
+      "abstract": "This paper provides background information and basic descriptive statistics for a representative survey of the German population conducted on our behalf by GfK in the first quarter of 2018. The survey covers various topics, including: 1) attitudes towards asylum seekers; 2) migrating workers in the workplace; 3) inflation and monetary policy; and 4) the role played by local budgets in local voting decisions. We also collect a broad range of socio-demographic and psychological indicators."
+    },
+    {
+      "id": "emissions",
+      "type": "working",
+      "year": "",
+      "title": "Emission Regulation and Firm Behavior",
+      "coauthors": "With Martin Simmler",
+      "venue": "Working paper",
+      "url": "",
+      "linkLabel": "",
+      "abstract": "In this paper we study the impact of nitrogen oxide emission regulation on plant level emissions and firm production, prices and profitability in Germany. We exploit variation in EU emission regulation. Up to 2010, national emission ceilings were set. In 2016 this was changed to relative emission reductions that had to be achieved by 2020. We compare plants/firms that complied in 2014 already with the relative emission reduction targets to plants/firms that did not. We show that the not-yet complying firms reduced after 2016 their emissions and increased their capital as well as employment. For treated manufacturing firms, an increase in operating revenues and no change in profitability is indicated, for treated energy plants the opposite is observed."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Council Size, Political Dedication and Municipal Budget Quality",
+      "description": "We study whether larger municipal councils improve the credibility of spending and revenue plans through better information and scrutiny, or undermine it through bargaining and competing claims on shared resources, and how political dedication shapes these effects.",
+      "topic": "Political economy",
+      "url": ""
+    },
+    {
+      "title": "Property taxes and the property market",
+      "description": "Tax base changes, distributional concerns, and their impact on the property market.",
+      "topic": "Public economics",
+      "url": ""
+    },
+    {
+      "title": "The local labor market for female executives: Evidence from the German gender quota for supervisory boards",
+      "description": "We examine whether Germany’s 2015 gender quota for supervisory boards raises female representation among managing directors in regulated groups’ subsidiaries, especially in less tight labor markets, lowers it at unregulated firms in local markets with greater exposure to regulated groups, and is associated with job tenure and geographic mobility patterns suggesting greater bargaining power for female executives.",
+      "topic": "Gender and institutions",
+      "url": ""
+    }
+  ],
+  "teaching": [
+    {
+      "course": "Applied Econometrics",
+      "level": "PhD",
+      "years": "2017–2023"
+    },
+    {
+      "course": "Empirical Macroeconomics",
+      "level": "Master’s",
+      "years": "2017–2023"
+    },
+    {
+      "course": "Microeconomics",
+      "level": "Master’s",
+      "years": "2022–2025"
+    },
+    {
+      "course": "Introduction to Empirical Economic Research",
+      "level": "Undergraduate",
+      "years": "2018–2019"
+    },
+    {
+      "course": "Selected Topics in Empirical Economics",
+      "level": "Undergraduate seminar",
+      "years": "2017–2023"
+    }
+  ],
+  "site_url": "https://israelgad.github.io"
+}

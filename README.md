@@ -1,0 +1,29 @@
+# Israel García Domínguez — personal website
+
+Published at **https://israelgad.github.io/** using GitHub Pages. The complete website is hosted here directly, with four pages, local fonts and images, and a downloadable CV. It has no iframe or dependency on Google Sites or ChatGPT Sites.
+
+## Update content
+
+Edit `site-data.json`. It contains the biography, research, projects, teaching, academic activities, and contact details. Keep the personal email `israelgarcia_dominguez@hotmail.com` and omit phone numbers. Preserve publication status and distinguish projects, working papers and publications.
+
+Commit and push changes to `main`. The **Publish academic website** GitHub Actions workflow builds the pages and publishes `dist/` to GitHub Pages automatically. Only the generated site is deployed; scripts, source data, and this README remain in the public source repository.
+
+`build.py` uses only Python's standard library. Styles, browser interactions and public assets are in `static/`. Do not edit the generated `dist/` files. Set `site_url` in `site-data.json` when changing the primary domain; it controls canonical tags, social metadata, structured data and the sitemap.
+
+## CV
+
+The downloadable CV is `static/assets/Israel-Garcia-Dominguez-CV.pdf`. Its website link points to the GitHub Pages address. It uses the owner's personal email and contains no phone number. `prepare-cv.py <original-pdf>` can prepare a new website copy from the original three-page CV layout; it requires PyMuPDF and preserves the original. The private original CV is not stored here.
+
+## Local preview and verification
+
+Run `python build.py`, then `python -m http.server 8765 --bind 127.0.0.1 --directory dist`. Open `http://127.0.0.1:8765/`.
+
+`python verify.py` checks content, navigation, responsive layouts, assets, metadata and downloadable CV access using the separately installed Python Playwright package and Chromium. Install these only if browser checks are needed. Screenshots and results go to ignored `output/playwright/`. `WEBSITE_TEST_URL` can point those checks at the published website.
+
+## Search discovery
+
+The build produces `robots.txt` and `sitemap.xml` with the GitHub Pages URLs. The GitHub address is a separate Google Search Console property from the former websites. To verify it, add its URL-prefix property in Search Console, then supply that property's HTML verification value as `google_site_verification` in `site-data.json`. Rebuild and publish, verify ownership in Google, and submit `sitemap.xml`. The field is empty until a matching verification value is supplied.
+
+## Attribution
+
+The portrait is the owner's photo from the original Google Site. `static/assets/fiscal-reform-figure1.png` is the unmodified Figure 1 from García & Hayo (2026), used with the article's CC BY 4.0 attribution and license link on the homepage. DM Sans and Source Serif font license files accompany their locally hosted font files. This repository does not grant a blanket license over personal text, the CV, portrait or academic publications.
