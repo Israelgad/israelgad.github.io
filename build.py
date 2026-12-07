@@ -66,15 +66,15 @@ def shell(active, content, title, description):
 <html lang="en"><head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{esc(title)}</title><meta name="description" content="{esc(description, quote=True)}">
-  <meta name="theme-color" content="#174b3c">
+  <meta name="theme-color" content="#082b3e">
   <meta name="robots" content="index, follow, max-image-preview:large">
 {verification_meta}
 {profile_schema}
   <meta property="og:type" content="website"><meta property="og:title" content="{esc(title, quote=True)}">
   <meta property="og:description" content="{esc(description, quote=True)}"><meta property="og:url" content="{origin}/{filename}">
   <meta property="og:image" content="{origin}/assets/original-0.jpg">
-  <link rel="canonical" href="{origin}/{filename}"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
+  <link rel="canonical" href="{origin}/{filename}"><link rel="icon" href="assets/favicon.svg?v=valencia-20261207" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=valencia-20261207"><script src="script.js" defer></script>
 </head><body data-page="{active}">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="sidebar">

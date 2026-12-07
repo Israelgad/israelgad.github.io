@@ -4,6 +4,8 @@ Published at **https://israelgad.github.io/** using GitHub Pages. The complete w
 
 ## Update content
 
+The visual palette is inspired by the Universitat de València Faculty of Economics reference supplied by the owner: deep navy `#082b3e`, orange `#ff8a00`, white, and restrained neutral section backgrounds. Colours are defined in `static/styles.css`; the browser theme colour and existing initials favicon match. No university logo or new affiliation has been added. Add an institutional logo only when the owner supplies it and requests placement. Keep page URLs, canonical tags, verification data and sitemap settings intact during visual updates. The stylesheet and favicon URLs include a palette version to refresh cached assets; update that version when needed for subsequent theme changes.
+
 Edit `site-data.json`. It contains the biography, research, projects, teaching, academic activities, and contact details. Keep the personal email `israelgarcia_dominguez@hotmail.com` and omit phone numbers. Preserve publication status and distinguish projects, working papers and publications.
 
 Commit and push changes to `main`. The **Publish academic website** GitHub Actions workflow builds the pages and publishes `dist/` to GitHub Pages automatically. Only the generated site is deployed; scripts, source data, and this README remain in the public source repository.
