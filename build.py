@@ -74,7 +74,7 @@ def shell(active, content, title, description):
   <meta property="og:description" content="{esc(description, quote=True)}"><meta property="og:url" content="{origin}/{filename}">
   <meta property="og:image" content="{origin}/assets/original-0.jpg">
   <link rel="canonical" href="{origin}/{filename}"><link rel="icon" href="assets/favicon.svg?v=valencia-20261207" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=valencia-20261207"><script src="script.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=orange-20261210"><script src="script.js" defer></script>
 </head><body data-page="{active}">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="sidebar">
