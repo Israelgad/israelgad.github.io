@@ -21,6 +21,11 @@ def external(url, label, css='text-link', extra=''):
     return f'<a class="{css}" href="{esc(url, quote=True)}" target="_blank" rel="noopener noreferrer" {extra}>{esc(label)} {arrow}</a>'
 
 
+def paper_tags(paper):
+    tags = ''.join(f'<li>{esc(tag)}</li>' for tag in paper.get('tags', []))
+    return f'<ul class="paper-tags" aria-label="Paper topics">{tags}</ul>' if tags else ''
+
+
 def paper_html(p):
     language = p.get('language', 'en')
     label = '<span class="language-note">In German</span>' if language == 'de' else ''
@@ -29,6 +34,7 @@ def paper_html(p):
       <div class="paper-year">{esc(p['year']) if p['year'] else '—'}</div>
       <div class="paper-body"><h3 lang="{language}">{esc(p['title'])}</h3>
         <p class="paper-authors">{esc(p['coauthors'])}</p><p class="paper-venue">{esc(p['venue'])}</p>
+        {paper_tags(p)}
         <div class="paper-links">{link}{label}</div>
         <details class="abstract"><summary>Read abstract <span aria-hidden="true">+</span></summary><p lang="{language}">{esc(p['abstract'])}</p></details>
       </div>
@@ -74,37 +80,45 @@ def shell(active, content, title, description):
   <meta property="og:description" content="{esc(description, quote=True)}"><meta property="og:url" content="{origin}/{filename}">
   <meta property="og:image" content="{origin}/assets/original-0.jpg">
   <link rel="canonical" href="{origin}/{filename}"><link rel="icon" href="assets/favicon.svg?v=valencia-20261207" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=orange-20261210"><script src="script.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=research-topics"><script src="script.js?v=site-header" defer></script>
 </head><body data-page="{active}">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="sidebar">
-    <a class="identity" href="/" aria-label="Israel García Domínguez, home">
-      <div class="portrait"><img src="assets/original-0.jpg" alt="Portrait of Israel García Domínguez" width="551" height="720" fetchpriority="high"></div>
-      <div class="identity-copy"><span class="identity-name">Israel García<br>Domínguez<span class="identity-dot" aria-hidden="true">.</span></span><span class="identity-role">Economist</span></div>
-    </a>
+  <header class="site-header"><div class="header-inner">
+    <a class="identity" href="/" aria-label="Israel García Domínguez, home">{esc(data['name'])}<span class="identity-dot" aria-hidden="true">.</span></a>
     <button class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-navigation" hidden><span>Menu</span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
     <nav class="site-nav" id="site-navigation" aria-label="Main navigation">{''.join(navigation)}</nav>
-    <div class="sidebar-bottom"><span class="sidebar-label">Get in touch</span><a class="sidebar-email" href="mailto:{esc(data['email'])}">{esc(data['email'])}</a><p>{esc(data['location'])}</p></div>
-  </header>
+  </div></header>
   <div class="page-wrap"><main id="main" class="content" tabindex="-1">{content}</main>
   <footer class="site-footer"><div><span>© {date.today().year} {esc(data['name'])}</span><a href="mailto:{esc(data['email'])}">Email {arrow}</a></div><div class="profile-links">{profiles}</div></footer></div>
 </body></html>'''
 
 
+home_projects = ''.join(f'<li><span>{esc(project["topic"])}</span><h3>{esc(project["title"])}</h3></li>' for project in data['projects'])
 home = f'''
 <section class="home-intro" aria-labelledby="name">
-  <p class="eyebrow">Postdoctoral researcher <span aria-hidden="true">/</span> Thünen Institute</p>
-  <h1 id="name">Israel García<br>Domínguez<span class="title-dot" aria-hidden="true">.</span></h1>
-  <p class="home-lead">{esc(data['intro'])}</p>
-  <div class="introduction"><p>{esc(data['bio'])}</p><p>{esc(data['methods'])}</p></div>
-  <div class="home-actions"><a class="button" href="research.html">Explore my research <span aria-hidden="true">↗</span></a>{external(data['cv'], 'View CV')}</div>
-  <p class="current-note"><span>October 2026</span> Visiting researcher at Universitat de Valencia. <a href="about.html">More about me <span aria-hidden="true">↗</span></a></p>
+  <div class="intro-copy">
+    <p class="eyebrow">Postdoctoral researcher <span aria-hidden="true">/</span> Thünen Institute</p>
+    <h1 id="name">Israel García<br>Domínguez<span class="title-dot" aria-hidden="true">.</span></h1>
+    <p class="home-lead">{esc(data['intro'])}</p>
+    <div class="introduction"><p>{esc(data['bio'])}</p><p>{esc(data['methods'])}</p></div>
+    <div class="home-actions"><a class="button" href="research.html">Explore my research <span aria-hidden="true">↗</span></a>{external(data['cv'], 'View CV')}</div>
+    <p class="current-note"><span>October 2026</span> Visiting researcher at Universitat de Valencia. <a href="about.html">More about me <span aria-hidden="true">↗</span></a></p>
+  </div>
+  <div class="intro-visual">
+    <img class="municipal-map" src="assets/spain-municipalities.webp" alt="" width="1100" height="860">
+    <div class="intro-portrait"><img src="assets/original-0.jpg" alt="Portrait of Israel García Domínguez" width="551" height="720" fetchpriority="high"></div>
+    <p class="map-credit">Map adapted from <a href="https://www.geoboundaries.org/api/current/gbOpen/ESP/ADM3/">IGN / geoBoundaries</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  </div>
   <ul class="research-topics" aria-label="Research interests">{''.join(f'<li>{esc(interest)}</li>' for interest in data['research_interests'])}</ul>
 </section>
 <section class="featured-section" aria-labelledby="featured-title">
   <div class="section-heading"><p class="eyebrow">Research in focus</p><a class="text-link" href="research.html">All research <span aria-hidden="true">↗</span></a></div>
-  <div class="featured-grid"><div class="featured-copy"><p class="publication-label">Latest publication · {esc(featured['year'])}</p><h2 id="featured-title">{esc(featured['title'])}</h2><p class="featured-venue">{esc(featured['venue'])}</p><p class="featured-summary">After Spain’s municipal reform, municipalities with a higher share of female politicians made smaller cuts to social services spending.</p><div class="featured-links">{external(featured['url'], 'Read the article')}<a class="text-link" href="research.html#paper-{featured['id']}">Abstract <span aria-hidden="true">↗</span></a></div></div>
+  <div class="featured-grid"><div class="featured-copy"><p class="publication-label">Latest publication · {esc(featured['year'])}</p><h2 id="featured-title">{esc(featured['title'])}</h2><p class="featured-venue">{esc(featured['venue'])}</p>{paper_tags(featured)}<p class="featured-summary">After Spain’s municipal reform, municipalities with a higher share of female politicians made smaller cuts to social services spending.</p><div class="featured-links">{external(featured['url'], 'Read the article')}<a class="text-link" href="research.html#paper-{featured['id']}">Abstract <span aria-hidden="true">↗</span></a></div></div>
   <figure class="research-figure"><a href="assets/fiscal-reform-figure1.png" target="_blank" rel="noopener" aria-label="Open the full-size figure"><img src="assets/fiscal-reform-figure1.png" alt="Estimated effect of the reform on social services spending becomes less negative as the share of female politicians rises. The shaded band shows a 95% confidence interval." width="1405" height="1009" loading="lazy"></a><figcaption>Figure 1 · García &amp; Hayo (2026). <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.</figcaption></figure></div>
+</section>
+<section class="home-projects" aria-labelledby="home-projects-title">
+  <div class="group-heading"><h2 id="home-projects-title">Current projects</h2><a class="text-link" href="research.html#projects">Project summaries <span aria-hidden="true">↗</span></a></div>
+  <ul>{home_projects}</ul>
 </section>
 <section class="home-contact" id="contact" aria-labelledby="contact-title"><div><p class="eyebrow">Contact</p><h2 id="contact-title">Let’s talk research<span class="title-dot" aria-hidden="true">.</span></h2></div><a class="contact-email" href="mailto:{esc(data['email'])}">{esc(data['email'])} <span aria-hidden="true">↗</span></a></section>
 '''

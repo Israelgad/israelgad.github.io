@@ -43,7 +43,7 @@ document.addEventListener('keydown', (event) => {
   }
 });
 document.addEventListener('click', (event) => {
-  if (!event.target.closest('.sidebar')) closeMenu();
+  if (!event.target.closest('.site-header')) closeMenu();
 });
 mobile.addEventListener('change', updateMenu);
 updateMenu();

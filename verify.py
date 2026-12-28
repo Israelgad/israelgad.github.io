@@ -37,7 +37,8 @@ with sync_playwright() as p:
         body = page.locator('body').inner_text()
         assert 'israel.garcia-dominguez@thuenen.de' not in body
         assert '+49' not in body
-        assert page.locator('.portrait img').evaluate('(img) => img.complete && img.naturalWidth > 0')
+        if filename == 'index.html':
+            assert page.locator('.intro-portrait img').evaluate('(img) => img.complete && img.naturalWidth > 0')
         assert page.evaluate("document.fonts.check('16px \"DM Sans\"') && document.fonts.check('16px \"Source Serif\"')")
         assert page.locator('.cv-link').get_attribute('href') == data['cv']
         ids = page.locator('[id]').evaluate_all('(elements) => elements.map(e => e.id)')

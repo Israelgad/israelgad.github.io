@@ -185,6 +185,7 @@
   "papers": [
     {
       "id": "politicians-sex",
+      "tags": ["Gender and politics", "Budget cycles", "Local government"],
       "type": "publication",
       "year": "2025",
       "title": "The influence of politicians’ sex on political budget cycles: An empirical analysis of Spanish municipalities",
@@ -196,6 +197,7 @@
     },
     {
       "id": "fiskalregeln",
+      "tags": ["Fiscal rules", "Gender quotas", "Budget transparency"],
       "type": "publication",
       "year": "2025",
       "title": "Wirken Fiskalregeln kontextspezifisch? Evidenz für Gemeinden in Spanien",
@@ -208,6 +210,7 @@
     },
     {
       "id": "signalling",
+      "tags": ["Budget cycles", "Voter information", "Germany"],
       "type": "publication",
       "year": "2021",
       "title": "Political budget cycles revisited: Testing the signalling process",
@@ -219,6 +222,7 @@
     },
     {
       "id": "forecast-errors",
+      "tags": ["Budget forecasts", "Budget transparency", "Local government"],
       "type": "working",
       "year": "2023",
       "title": "Budget Forecast Errors in Spanish Municipalities: The Role of Transparency",
@@ -230,6 +234,7 @@
     },
     {
       "id": "fiscal-reform",
+      "tags": ["Fiscal reform", "Gender and politics", "Local government"],
       "type": "publication",
       "year": "2026",
       "title": "Fiscal Reform in Spanish Municipalities: Gender Differences in Budgetary Adjustment",
@@ -241,6 +246,7 @@
     },
     {
       "id": "public-attitudes",
+      "tags": ["Public opinion", "Migration", "Germany"],
       "type": "working",
       "year": "2018",
       "title": "Public Attitudes Towards Asylum Seekers, Immigrants in the Workplace, Inflation, and Local Budgets: Evidence from a Representative Survey of the German Population",
@@ -252,6 +258,7 @@
     },
     {
       "id": "emissions",
+      "tags": ["Environmental regulation", "Firm behavior", "Germany"],
       "type": "working",
       "year": "",
       "title": "Emission Regulation and Firm Behavior",
